@@ -1,5 +1,7 @@
 # Polynomial-size graphs with perfect state transfer and graphs with rank-two average mixing
 
+**Companion paper.** Bowei Liu (2026). [Read the preprint on Zenodo (DOI 10.5281/zenodo.24995075)](https://doi.org/10.5281/zenodo.24995075).
+
 This archive gives Lean proofs of two problems in the published version of Gabriel Coutinho and Krystal Guo’s [*Selected open problems in continuous-time quantum walks*](https://doi.org/10.1515/spma-2024-0025).
 
 - **Problem 2.2.** For every diameter d ≥ 2, a connected bipartite graph with at most 1600 d⁴ vertices and 8000 d⁶ edges has perfect state transfer between vertices at distance d.
